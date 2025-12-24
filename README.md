@@ -1,3 +1,5 @@
+<img width="1536" height="1024" alt="banner-3" src="https://github.com/user-attachments/assets/84b70d7d-48c7-4e91-a9fd-5c5838446081" />
+
 # RTSP → Kafka Producer
 
 A Dockerized RTSP → Kafka ingestion template with hot-swappable configuration
@@ -451,3 +453,4 @@ The focus was not feature completeness, but:
 This mirrors how many in-house production systems evolve under real constraints.
 
 ---
+
