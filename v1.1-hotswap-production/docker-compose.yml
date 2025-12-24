@@ -1,0 +1,12 @@
+# Image repo link :https://hub.docker.com/r/devprincekumar/rtsp-kafka-producer
+
+version: "3.8"
+
+services:
+  rtsp-kafka-producer:
+    image: devprincekumar/rtsp-kafka-producer:v1.1-config-hotswap
+    container_name: rtsp-kafka-producer
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - ./config:/config

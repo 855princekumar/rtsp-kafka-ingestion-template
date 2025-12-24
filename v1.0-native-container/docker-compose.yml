@@ -1,0 +1,6 @@
+# Image repo URL: https://hub.docker.com/r/devprincekumar/rtsp-kafka-producer
+services:
+  cam-test:
+    image: devprincekumar/rtsp-kafka-producer:v1.0
+    network_mode: host
+    restart: unless-stopped
